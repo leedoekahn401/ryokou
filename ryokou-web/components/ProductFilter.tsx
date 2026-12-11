@@ -52,7 +52,7 @@ export function ProductFilter({
     priceRange[1] < maxPrice;
 
   return (
-    <div className="rounded-lg border border-[navy] bg-white p-4">
+    <div className="rounded-lg border border-[#e6edf5] bg-white p-4">
       <div className="flex items-center justify-between">
         <Space size={8}>
           <FilterOutlined className="text-[15px]" />

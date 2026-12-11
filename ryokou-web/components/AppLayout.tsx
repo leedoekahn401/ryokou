@@ -26,8 +26,8 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       label: <Link href="/product-list">{t("Nav.products")}</Link>,
     },
     {
-      key: "/order-list",
-      label: <Link href="/order-list">{t("Nav.orders")}</Link>,
+      key: "/order-history",
+      label: <Link href="/order-history">{t("Nav.orders")}</Link>,
     }
   ];
 

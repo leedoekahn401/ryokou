@@ -26,7 +26,11 @@
     "inStock": "在庫あり",
     "outOfStock": "在庫切れ",
     "addToOrder": "注文に追加",
-    "viewDetails": "詳細"
+    "viewDetails": "詳細",
+    "paginationTotal": "{start}–{end}件 / 全{total}件",
+    "perPage": "件/ページ",
+    "prevPage": "前のページ",
+    "nextPage": "次のページ"
   },
   "ProductSearch": {
     "title": "商品を探す",

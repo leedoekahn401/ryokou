@@ -26,7 +26,11 @@
     "inStock": "In Stock",
     "outOfStock": "Out of Stock",
     "addToOrder": "Add to Order",
-    "viewDetails": "Details"
+    "viewDetails": "Details",
+    "paginationTotal": "{start}–{end} of {total} products",
+    "perPage": "/ page",
+    "prevPage": "Previous page",
+    "nextPage": "Next page"
   },
   "ProductSearch": {
     "title": "Find Products",

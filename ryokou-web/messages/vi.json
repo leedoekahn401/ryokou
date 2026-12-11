@@ -26,7 +26,11 @@
     "inStock": "Còn hàng",
     "outOfStock": "Hết hàng",
     "addToOrder": "Thêm vào đơn",
-    "viewDetails": "Chi tiết"
+    "viewDetails": "Chi tiết",
+    "paginationTotal": "{start}–{end} / {total} sản phẩm",
+    "perPage": "/ trang",
+    "prevPage": "Trang trước",
+    "nextPage": "Trang sau"
   },
   "ProductSearch": {
     "title": "Tìm sản phẩm",
