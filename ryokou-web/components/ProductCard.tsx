@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { Button, Card, Space, Tag, Typography } from "antd";
 import { LinkOutlined, ShoppingCartOutlined } from "@ant-design/icons";
@@ -39,9 +40,14 @@ export function ProductCard({ product, onAddToOrder }: ProductCardProps) {
         },
       }}
     >
-      <div
-        className="mb-3 flex h-40 flex-col items-center justify-center gap-1 rounded-md  bg-slate-50 text-slate-400"
-      >
+      <div className="relative mb-3 h-40 overflow-hidden rounded-md bg-slate-50">
+        <Image
+          src={product.image}
+          alt={product.name}
+          fill
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+          className="object-contain p-2"
+        />
       </div>
       <Space orientation="vertical" size="small" className="w-full">
         <div className="flex items-center justify-between gap-2">

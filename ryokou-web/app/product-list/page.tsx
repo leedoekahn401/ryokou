@@ -3,7 +3,7 @@
 import React, { useMemo, useState } from "react";
 import { Col, Input, Row, Space, Typography } from "antd";
 import { useTranslations } from "next-intl";
-import { ProductFilter } from "@/components/ProductFilter";
+import { ProductFilter, type PriceSortOrder } from "@/components/ProductFilter";
 import { ProductGrid } from "@/components/ProductGrid";
 import { PRODUCTS } from "@/lib/data";
 
@@ -19,6 +19,7 @@ export default function ProductListPage() {
   const [selectedCategories, setSelectedCategories] = useState<CategoryKey[]>([]);
   const [priceRange, setPriceRange] = useState<[number, number]>([0, MAX_PRICE]);
   const [inStockOnly, setInStockOnly] = useState(false);
+  const [priceSort, setPriceSort] = useState<PriceSortOrder>("default");
 
   const searchFilteredProducts = useMemo(() => {
     const query = search.trim().toLowerCase();
@@ -49,7 +50,7 @@ export default function ProductListPage() {
   );
 
   const filteredProducts = useMemo(() => {
-    return searchFilteredProducts.filter((item) => {
+    const filtered = searchFilteredProducts.filter((item) => {
       if (
         selectedCategories.length > 0 &&
         !selectedCategories.includes(item.category)
@@ -62,9 +63,23 @@ export default function ProductListPage() {
       if (inStockOnly && !item.inStock) {
         return false;
       }
-      return true; S
+      return true;
     });
-  }, [searchFilteredProducts, selectedCategories, priceRange, inStockOnly]);
+
+    if (priceSort === "asc") {
+      return [...filtered].sort((a, b) => a.price - b.price);
+    }
+    if (priceSort === "desc") {
+      return [...filtered].sort((a, b) => b.price - a.price);
+    }
+    return filtered;
+  }, [
+    searchFilteredProducts,
+    selectedCategories,
+    priceRange,
+    inStockOnly,
+    priceSort,
+  ]);
 
   const toggleCategory = (cat: CategoryKey, checked: boolean) => {
     setSelectedCategories((prev) =>
@@ -99,10 +114,13 @@ export default function ProductListPage() {
             inStockOnly={inStockOnly}
             inStockCount={inStockCount}
             onInStockOnlyChange={setInStockOnly}
+            priceSort={priceSort}
+            onPriceSortChange={setPriceSort}
             onClearAll={() => {
               setSelectedCategories([]);
               setPriceRange([0, MAX_PRICE]);
               setInStockOnly(false);
+              setPriceSort("default");
             }}
           />
         </Col>

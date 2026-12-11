@@ -1,6 +1,6 @@
 /**
  * @typedef {"electrical" | "fa" | "hvac"} CategoryKey
- * @typedef {{ id: string; key: string; category: CategoryKey; name: string; code: string; description: string; price: number; inStock: boolean }} ProductDef
+ * @typedef {{ id: string; key: string; category: CategoryKey; name: string; code: string; description: string; price: number; inStock: boolean; image: string }} ProductDef
  */
 
 /** @type {Record<CategoryKey, string>} */
@@ -21,6 +21,7 @@ export const PRODUCTS = [
     description: "Cable",
     price: 120,
     inStock: true,
+    image: "/asset/products/cable-tray.jpg",
   },
   {
     id: "2",
@@ -31,6 +32,7 @@ export const PRODUCTS = [
     description: "Cool Breaker.",
     price: 350,
     inStock: false,
+    image: "/asset/products/breaker.png",
   },
   {
     id: "3",
@@ -41,6 +43,7 @@ export const PRODUCTS = [
     description: "factory automation.",
     price: 1200,
     inStock: true,
+    image: "/asset/products/plc.jpg",
   },
   {
     id: "4",
@@ -51,6 +54,7 @@ export const PRODUCTS = [
     description: "industrial machinery.",
     price: 850,
     inStock: true,
+    image: "/asset/products/inverter.jpg",
   },
   {
     id: "5",
@@ -61,6 +65,7 @@ export const PRODUCTS = [
     description: "High-efficiency",
     price: 2500,
     inStock: false,
+    image: "/asset/products/packaged-ac.jpg",
   },
   {
     id: "6",
@@ -71,5 +76,6 @@ export const PRODUCTS = [
     description: "ventilation",
     price: 640,
     inStock: true,
+    image: "/asset/products/ventilator.jpg",
   },
 ];

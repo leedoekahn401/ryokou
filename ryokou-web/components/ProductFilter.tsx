@@ -2,11 +2,13 @@
 
 import React from "react";
 import { FilterOutlined } from "@ant-design/icons";
-import { Checkbox, Divider, Slider, Space, Typography } from "antd";
+import { Checkbox, Divider, Radio, Slider, Space, Typography } from "antd";
 import { useTranslations } from "next-intl";
 import { CATEGORY_LABELS } from "@/lib/data";
 
 type CategoryKey = import("@/lib/data").CategoryKey;
+
+export type PriceSortOrder = "default" | "asc" | "desc";
 
 const { Text } = Typography;
 
@@ -22,6 +24,8 @@ interface ProductFilterProps {
   inStockOnly: boolean;
   inStockCount: number;
   onInStockOnlyChange: (checked: boolean) => void;
+  priceSort: PriceSortOrder;
+  onPriceSortChange: (sort: PriceSortOrder) => void;
   onClearAll: () => void;
 }
 
@@ -35,17 +39,20 @@ export function ProductFilter({
   inStockOnly,
   inStockCount,
   onInStockOnlyChange,
+  priceSort,
+  onPriceSortChange,
   onClearAll,
 }: ProductFilterProps) {
   const t = useTranslations("ProductList");
   const hasActiveFilters =
     selectedCategories.length > 0 ||
     inStockOnly ||
+    priceSort !== "default" ||
     priceRange[0] > 0 ||
     priceRange[1] < maxPrice;
 
   return (
-    <div className="rounded-lg border border-[#e6edf5] bg-white p-4">
+    <div className="rounded-lg border border-[navy] bg-white p-4">
       <div className="flex items-center justify-between">
         <Space size={8}>
           <FilterOutlined className="text-[15px]" />
@@ -128,6 +135,24 @@ export function ProductFilter({
             {inStockCount}
           </Text>
         </div>
+      </Space>
+
+      <Divider className="my-4" />
+
+      <Space orientation="vertical" size={12} className="w-full">
+        <Text strong className="text-sm">
+          {t("sortByPrice")}
+        </Text>
+        <Radio.Group
+          value={priceSort}
+          onChange={(e) => onPriceSortChange(e.target.value as PriceSortOrder)}
+        >
+          <Space orientation="vertical" size={10}>
+            <Radio value="default">{t("sortDefault")}</Radio>
+            <Radio value="asc">{t("sortPriceAsc")}</Radio>
+            <Radio value="desc">{t("sortPriceDesc")}</Radio>
+          </Space>
+        </Radio.Group>
       </Space>
     </div>
   );
