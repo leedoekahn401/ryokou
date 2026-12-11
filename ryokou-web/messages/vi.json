@@ -32,6 +32,33 @@
     "prevPage": "Trang trước",
     "nextPage": "Trang sau"
   },
+  "ProductInfo": {
+    "backToList": "Quay lại danh sách",
+    "sku": "Mã SP",
+    "manufacturer": "Nhà sản xuất",
+    "perUnit": "/ {unit} (chưa thuế)",
+    "inStock": "Còn hàng — {qty} {unit}",
+    "lowStock": "Sắp hết hàng — còn {qty} {unit}",
+    "outOfStock": "Hết hàng",
+    "stockNote": "※ Tồn kho chỉ bị trừ khi nhân viên Sales duyệt đơn.",
+    "overview": "Tổng quan",
+    "quantity": "Số lượng",
+    "addToOrder": "Thêm vào đơn",
+    "cannotOrder": "Hết hàng — không thể đặt",
+    "manufacturerSite": "Trang nhà sản xuất",
+    "specs": "Thông số kỹ thuật",
+    "notFoundTitle": "Không tìm thấy sản phẩm",
+    "notFoundDescription": "Sản phẩm này không tồn tại hoặc không còn được cung cấp.",
+    "removeFromOrder": "Bỏ khỏi đơn ({qty})",
+    "inOrder": "Đã có {qty} {unit} trong đơn",
+    "maxReached": "Đã thêm toàn bộ số hàng còn trong kho vào đơn"
+  },
+  "OrderDraft": {
+    "kinds": "{count} loại sản phẩm",
+    "totalQty": "Tổng SL: {qty}",
+    "total": "Tổng (gồm thuế 10%):",
+    "clear": "Xóa đơn"
+  },
   "ProductSearch": {
     "title": "Tìm sản phẩm",
     "description": "Có bốn cách tìm sản phẩm: tìm theo mã hoặc từ khóa, mô tả nhu cầu bằng câu (tìm kiếm ngữ nghĩa), lọc theo điều kiện bên trái, hoặc trao đổi qua chat.",

@@ -32,6 +32,33 @@
     "prevPage": "前のページ",
     "nextPage": "次のページ"
   },
+  "ProductInfo": {
+    "backToList": "商品一覧に戻る",
+    "sku": "品番",
+    "manufacturer": "メーカー",
+    "perUnit": "/ {unit}（税抜）",
+    "inStock": "在庫あり — {qty} {unit}",
+    "lowStock": "残りわずか — 残り {qty} {unit}",
+    "outOfStock": "在庫切れ",
+    "stockNote": "※ 在庫は営業担当が注文を承認した時点で引き当てられます。",
+    "overview": "概要",
+    "quantity": "数量",
+    "addToOrder": "注文に追加",
+    "cannotOrder": "在庫切れのため注文できません",
+    "manufacturerSite": "メーカーサイト",
+    "specs": "仕様",
+    "notFoundTitle": "商品が見つかりません",
+    "notFoundDescription": "この商品は存在しないか、現在取り扱いがありません。",
+    "removeFromOrder": "注文から外す（{qty}）",
+    "inOrder": "注文に {qty} {unit} 追加済み",
+    "maxReached": "在庫分はすべて注文に追加済みです"
+  },
+  "OrderDraft": {
+    "kinds": "{count}品目",
+    "totalQty": "合計数量: {qty}",
+    "total": "合計（税込10%）:",
+    "clear": "クリア"
+  },
   "ProductSearch": {
     "title": "商品を探す",
     "description": "品番・キーワードで探す、文章で探す（意味検索）、左の条件で絞り込む、チャットで相談する、の4つの方法がございます。",

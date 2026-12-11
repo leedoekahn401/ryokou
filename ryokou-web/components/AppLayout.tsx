@@ -9,6 +9,7 @@ import { MailOutlined, PrinterOutlined } from "@ant-design/icons";
 import { useTranslations } from "next-intl";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import ChatbotPopup from "@/components/ChatbotPopup";
+import { OrderDraftBar } from "@/components/OrderDraftBar";
 
 const { Header, Content, Footer } = Layout;
 
@@ -33,7 +34,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
 
   return (
     <Layout className="min-h-screen">
-      <Header className="flex items-center gap-6 border-b border-[#f0f0f0] bg-white">
+      <Header className="flex items-center gap-3 border-b border-[#f0f0f0] bg-white px-4 sm:gap-6 sm:px-[50px]">
         <Link href="/" className="flex shrink-0 items-center">
           <Image
             src="/asset/logo.png"
@@ -41,7 +42,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
             width={439}
             height={91}
             priority
-            className="h-10 w-auto"
+            className="h-7 w-auto sm:h-10"
           />
         </Link>
         <Menu
@@ -49,7 +50,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           mode="horizontal"
           selectedKeys={[pathname]}
           items={navItems}
-          className="min-w-0 flex-1 border-b-0"
+          className="min-w-12 flex-1 border-b-0"
         />
         <LanguageSwitcher />
       </Header>
@@ -57,6 +58,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <Content className="flex flex-1 flex-col px-6 py-4">
         <div className="mx-auto w-full flex-1 rounded-lg bg-white p-6">
           {children}
+          {pathname.startsWith("/product-list") && <OrderDraftBar />}
         </div>
       </Content>
 

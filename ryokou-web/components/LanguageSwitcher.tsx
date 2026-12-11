@@ -30,7 +30,8 @@ export default function LanguageSwitcher() {
       disabled={isPending}
       prefix={<GlobalOutlined />}
       options={locales.map((l) => ({ value: l, label: localeLabels[l] }))}
-      className="w-[150px] shrink-0"
+      popupMatchSelectWidth={false}
+      className="w-[136px] shrink-0 sm:w-[150px]"
     />
   );
 }

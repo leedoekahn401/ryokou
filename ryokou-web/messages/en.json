@@ -32,6 +32,33 @@
     "prevPage": "Previous page",
     "nextPage": "Next page"
   },
+  "ProductInfo": {
+    "backToList": "Back to products",
+    "sku": "Code",
+    "manufacturer": "Manufacturer",
+    "perUnit": "/ {unit} (excl. tax)",
+    "inStock": "In stock — {qty} {unit}",
+    "lowStock": "Low stock — only {qty} {unit} left",
+    "outOfStock": "Out of stock",
+    "stockNote": "Stock is only deducted once Sales accepts the order.",
+    "overview": "Overview",
+    "quantity": "Quantity",
+    "addToOrder": "Add to order",
+    "cannotOrder": "Out of stock — cannot order",
+    "manufacturerSite": "Manufacturer site",
+    "specs": "Specifications",
+    "notFoundTitle": "Product not found",
+    "notFoundDescription": "This product does not exist or is no longer available.",
+    "removeFromOrder": "Remove from order ({qty})",
+    "inOrder": "{qty} {unit} in your order",
+    "maxReached": "All available stock is already in your order"
+  },
+  "OrderDraft": {
+    "kinds": "{count, plural, one {# product} other {# products}}",
+    "totalQty": "Total qty: {qty}",
+    "total": "Total (incl. 10% tax):",
+    "clear": "Clear"
+  },
   "ProductSearch": {
     "title": "Find Products",
     "description": "There are four ways to find products: search by part number or keyword, describe what you need in a sentence (semantic search), narrow down with the filters on the left, or ask us in the chat.",

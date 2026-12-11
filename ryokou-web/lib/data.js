@@ -1,6 +1,6 @@
 /**
  * @typedef {"electrical" | "fa" | "hvac"} CategoryKey
- * @typedef {{ id: string; key: string; category: CategoryKey; name: string; code: string; description: string; price: number; inStock: boolean; image: string; keywords: string[] }} ProductDef
+ * @typedef {{ id: string; key: string; category: CategoryKey; name: string; code: string; description: string; price: number; inStock: boolean; image: string; keywords: string[]; manufacturer: string; manufacturerUrl: string; unit: string; stockQuantity: number; overview: string; specs: Record<string, string> }} ProductDef
  */
 
 /** @type {Record<CategoryKey, string>} */
@@ -23,6 +23,20 @@ export const PRODUCTS = [
     inStock: true,
     image: "/asset/products/cable-tray.jpg",
     keywords: ["cable", "wire", "wiring", "ケーブル", "配線", "電線", "cáp", "dây điện"],
+    manufacturer: "Furukawa Electric",
+    manufacturerUrl: "https://www.furukawa.co.jp/",
+    unit: "m",
+    stockQuantity: 320,
+    overview:
+      "Galvanized steel cable for indoor and outdoor power distribution. Suited to factory wiring runs and building trunk lines.",
+    specs: {
+      "Conductor": "Annealed copper, 3 cores",
+      "Cross-section": "5.5 mm²",
+      "Rated voltage": "600 V",
+      "Sheath": "PVC, black",
+      "Operating temperature": "-20 to 60 °C",
+      "Standard": "JIS C 3342",
+    },
   },
   {
     id: "2",
@@ -35,6 +49,20 @@ export const PRODUCTS = [
     inStock: false,
     image: "/asset/products/breaker.png",
     keywords: ["breaker", "ブレーカー", "遮断器", "漏電", "分電盤", "cầu dao", "aptomat"],
+    manufacturer: "Panasonic",
+    manufacturerUrl: "https://www2.panasonic.biz/jp/densetsu/",
+    unit: "unit",
+    stockQuantity: 0,
+    overview:
+      "Moulded-case circuit breaker with earth leakage protection for distribution boards in factories and commercial buildings.",
+    specs: {
+      "Poles": "3P",
+      "Rated current": "50 A",
+      "Sensitivity current": "30 mA",
+      "Breaking capacity": "10 kA",
+      "Mounting": "DIN rail / panel",
+      "Standard": "JIS C 8201-2",
+    },
   },
   {
     id: "3",
@@ -47,6 +75,20 @@ export const PRODUCTS = [
     inStock: true,
     image: "/asset/products/plc.jpg",
     keywords: ["plc", "controller", "automation", "制御", "自動化", "シーケンサ", "điều khiển", "tự động"],
+    manufacturer: "Mitsubishi Electric",
+    manufacturerUrl: "https://www.mitsubishielectric.com/fa/",
+    unit: "unit",
+    stockQuantity: 6,
+    overview:
+      "Compact programmable logic controller with built-in Ethernet and analog I/O for small to mid-size equipment control.",
+    specs: {
+      "Inputs": "16 points (24 V DC)",
+      "Outputs": "16 points (relay)",
+      "Power supply": "100–240 V AC",
+      "Program capacity": "64k steps",
+      "Communication": "Ethernet / RS-485",
+      "Dimensions": "150 × 90 × 83 mm",
+    },
   },
   {
     id: "4",
@@ -59,6 +101,20 @@ export const PRODUCTS = [
     inStock: true,
     image: "/asset/products/inverter.jpg",
     keywords: ["inverter", "motor", "インバーター", "インバータ", "モーター", "biến tần", "động cơ"],
+    manufacturer: "Yaskawa Electric",
+    manufacturerUrl: "https://www.yaskawa.co.jp/",
+    unit: "unit",
+    stockQuantity: 24,
+    overview:
+      "General-purpose inverter for variable-speed control of pumps, fans and conveyors, cutting energy use on industrial machinery.",
+    specs: {
+      "Input": "3-phase 200 V",
+      "Applicable motor": "3.7 kW",
+      "Control method": "V/f, open-loop vector",
+      "Output frequency": "0.01–590 Hz",
+      "Protection": "IP20",
+      "Communication": "RS-485 (Modbus)",
+    },
   },
   {
     id: "5",
@@ -71,6 +127,20 @@ export const PRODUCTS = [
     inStock: false,
     image: "/asset/products/packaged-ac.jpg",
     keywords: ["air condition", "aircon", "hvac", "エアコン", "空調", "冷房", "暖房", "điều hòa", "máy lạnh"],
+    manufacturer: "Daikin",
+    manufacturerUrl: "https://www.daikin.co.jp/",
+    unit: "set",
+    stockQuantity: 0,
+    overview:
+      "4-way ceiling cassette air conditioner for offices and stores, with high-efficiency inverter compressor.",
+    specs: {
+      "Cooling capacity": "8.0 kW",
+      "Heating capacity": "9.0 kW",
+      "Power supply": "3-phase 200 V",
+      "Refrigerant": "R32",
+      "Panel size": "950 × 950 mm",
+      "Noise level": "31–43 dB",
+    },
   },
   {
     id: "6",
@@ -83,5 +153,19 @@ export const PRODUCTS = [
     inStock: true,
     image: "/asset/products/ventilator.jpg",
     keywords: ["ventilat", "exhaust", "fan", "換気", "送風", "thông gió", "quạt"],
+    manufacturer: "Mitsubishi Electric",
+    manufacturerUrl: "https://www.mitsubishielectric.co.jp/ldg/ja/air/",
+    unit: "unit",
+    stockQuantity: 58,
+    overview:
+      "Heat-recovery ventilator that exchanges stale indoor air for fresh air while keeping room temperature stable.",
+    specs: {
+      "Air volume": "250 m³/h",
+      "Heat exchange efficiency": "77%",
+      "Power supply": "Single-phase 100 V",
+      "Power consumption": "92 W",
+      "Duct diameter": "150 mm",
+      "Noise level": "26–34 dB",
+    },
   },
 ];
