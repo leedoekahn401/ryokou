@@ -1,0 +1,12 @@
+/* Colours used by components/OrderInfo.tsx as Tailwind classes (bg-page, text-brand, ...).
+   Imported once from globals.css, after tailwindcss. */
+@theme {
+  --color-page: #F3F6FA;       /* table label cells */
+  --color-subtle: #34425A;     /* secondary text */
+  --color-muted: #51607A;      /* hints, captions */
+  --color-brand: navy;         /* same navy as the antd buttons in globals.css */
+  --color-brand-dark: #000066;
+  --color-brand-tint: #E8EAF6; /* light navy background (current step, "accepted" badge) */
+  --color-line: #DCE4EE;       /* borders */
+  --color-line-soft: #E8EDF4;  /* row dividers, table header */
+}
