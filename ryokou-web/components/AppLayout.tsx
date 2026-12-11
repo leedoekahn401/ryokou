@@ -36,7 +36,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       <Header className="flex items-center gap-6 border-b border-[#f0f0f0] bg-white">
         <Link href="/" className="flex shrink-0 items-center">
           <Image
-            src="/logo.png"
+            src="/asset/logo.png"
             alt={t("Common.companyName")}
             width={439}
             height={91}
@@ -65,7 +65,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           <div className="flex flex-col gap-2">
             <Link href="/" className="flex shrink-0 items-center">
               <Image
-                src="/logo.png"
+                src="/asset/logo.png"
                 alt={t("Common.companyName")}
                 width={439}
                 height={91}
