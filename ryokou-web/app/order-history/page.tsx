@@ -712,6 +712,7 @@ const CSS = `
     .oh-btn--icon .oh-ic { width:22px; height:22px; }
     .oh-btn--row { min-height:30px; padding:0 10px; border-radius:4px; font-size:13px; color:var(--slate-800); background:linear-gradient(#ffffff,#e9eef4);
       box-shadow:0 0 0 1px var(--slate-300),0 1px 0 var(--slate-300),0 2px 3px rgba(15,23,42,.08); }
+    .oh-btn--row { white-space:nowrap; }
     .oh-btn--row .oh-ic { color:var(--blue-700); }
     .oh-btn--row:hover { color:var(--blue-700); }
 
@@ -745,6 +746,7 @@ const CSS = `
     .oh-list .c-prod { min-width:12em; }
     .oh-list .c-total { font-weight:700; }
     .oh-list .c-act { text-align:center; }
+    .oh-list .c-act, .oh-list thead th:last-child { position:sticky; right:0; background:#fff; box-shadow:-1px 0 0 var(--slate-300); }
     .oh-done-date { color:var(--slate-600); }
 
     .oh-st { display:inline-flex; align-items:center; gap:3px; padding:1px 7px 1px 5px; border-radius:3px; font-size:12px; font-weight:700; color:#fff; white-space:nowrap; line-height:1.6; }
