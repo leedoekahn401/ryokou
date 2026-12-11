@@ -49,5 +49,113 @@
     "replyContact": "Bạn có thể liên hệ với chúng tôi qua Email: ryoko.company@gmail.com hoặc Fax: +81-3-1234-5678.",
     "replyOrder": "Bạn có thể xem đơn hàng tại trang Đơn hàng. Nếu cần hỗ trợ thêm, vui lòng gửi email tới ryoko.company@gmail.com.",
     "replyFallback": "Cảm ơn bạn đã nhắn tin! Để được báo giá hoặc tư vấn chi tiết, vui lòng liên hệ ryoko.company@gmail.com hoặc Fax +81-3-1234-5678."
+  },
+  "Home": {
+    "hero": {
+      "badge": "Chỉ dành cho doanh nghiệp đã ký hợp đồng",
+      "title": "Nguồn sản phẩm số lượng lớn, đa dạng, giá tốt nhất",
+      "stat1Value": "~200",
+      "stat1Label": "nhà phân phối",
+      "stat2Value": "tới 100.000",
+      "stat2Label": "sản phẩm từ 1 nhà phân phối",
+      "featuredTitle": "Sản phẩm mới và tin nổi bật",
+      "featuredBadge": "Sản phẩm mới",
+      "featuredName": "Điều hòa cassette âm trần 4 hướng 8.0kW",
+      "featuredDescription": "Mẫu mới 3 pha 200V cho văn phòng và cửa hàng diện tích lớn",
+      "featuredCta": "Đăng nhập để xem giá và tồn kho"
+    },
+    "news": {
+      "title": "Tin tức",
+      "news1": "Lịch làm việc và giao hàng dịp nghỉ Tết",
+      "news2": "Thông báo về chính sách bảo hành mới",
+      "news3": "Ra mắt sản phẩm mới AC-MI-PK80",
+      "viewAll": "Xem tất cả tin tức"
+    },
+    "categories": {
+      "title": "Lĩnh vực cung cấp",
+      "electrical": {
+        "name": "Vật tư điện",
+        "items": "Tủ điện, CB, thiết bị đi dây, cáp"
+      },
+      "fa": {
+        "name": "Thiết bị FA",
+        "items": "Cảm biến, thiết bị điều khiển, linh kiện tủ điều khiển"
+      },
+      "hvac": {
+        "name": "Điều hòa không khí",
+        "items": "Điều hòa dân dụng, thương mại, quạt thông gió"
+      },
+      "housing": {
+        "name": "Thiết bị nhà ở",
+        "items": "Đèn chiếu sáng, máy nước nóng, điện mặt trời"
+      }
+    },
+    "features": {
+      "title": "Bạn có thể làm gì trên website này?",
+      "subtitle": "Mở khóa tính năng tìm kiếm, giá, tồn kho và đặt hàng sau khi đăng nhập",
+      "compare": {
+        "title": "So sánh và đặt hàng số lượng lớn",
+        "description": "So sánh sản phẩm của nhiều nhà cung cấp trên cùng một màn hình, đặt nhiều sản phẩm trong một lần."
+      },
+      "tracking": {
+        "title": "Theo dõi đơn hàng",
+        "description": "Mỗi đơn hàng đều hiển thị trạng thái và ngày giao dự kiến, từ chờ xác nhận đến đã giao."
+      }
+    },
+    "flow": {
+      "title": "Quy trình đặt hàng",
+      "login": {
+        "title": "Đăng nhập",
+        "description": "Dùng tài khoản do công ty cấp"
+      },
+      "search": {
+        "title": "Tìm sản phẩm",
+        "description": "Tìm kiếm, lọc và hỏi chatbot"
+      },
+      "order": {
+        "title": "Đặt hàng",
+        "description": "Nhập số lượng, địa chỉ giao, kiểm tra rồi đặt hàng"
+      },
+      "confirm": {
+        "title": "Chờ xác nhận",
+        "description": "Chờ bộ phận bán hàng xác nhận đơn hàng"
+      },
+      "delivery": {
+        "title": "Chờ giao hàng",
+        "description": "Chờ bộ phận vận chuyển xuất kho và giao hàng"
+      }
+    },
+    "company": {
+      "title": "Thông tin chung",
+      "name": {
+        "label": "Tên công ty",
+        "value": "Ryokou Co., Ltd."
+      },
+      "founded": {
+        "label": "Năm thành lập",
+        "value": "1960"
+      },
+      "headOffice": {
+        "label": "Trụ sở chính",
+        "value": "〒514-0131 Tỉnh Mie, thành phố Tsu, khu Anotsudai 1 Chome, số 6-5"
+      },
+      "offices": {
+        "label": "Văn phòng",
+        "value": "Trụ sở chính / Tsu / FA / Yokkaichi / Suzuka / Matsusaka / Ise / Housing (Suzuka) / Takarazuka"
+      },
+      "business": {
+        "label": "Lĩnh vực kinh doanh",
+        "value": "Vật tư điện, thiết bị nhà ở, thiết bị FA và điều hòa"
+      },
+      "group": {
+        "label": "Tập đoàn",
+        "value": "Taisei Holdings"
+      }
+    },
+    "contact": {
+      "title": "Thông tin liên hệ",
+      "phoneLabel": "Điện thoại",
+      "faxLabel": "Fax"
+    }
   }
 }

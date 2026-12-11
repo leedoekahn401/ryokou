@@ -49,5 +49,113 @@
     "replyContact": "You can reach us via Email at ryoko.company@gmail.com or Fax at +81-3-1234-5678.",
     "replyOrder": "You can review your orders on the Orders page. If you need assistance with a specific order, please email ryoko.company@gmail.com.",
     "replyFallback": "Thank you for your message! For detailed inquiries or quotes, please contact us at ryoko.company@gmail.com or +81-3-1234-5678."
+  },
+  "Home": {
+    "hero": {
+      "badge": "For contracted businesses only",
+      "title": "Bulk sourcing — wide selection at the best prices",
+      "stat1Value": "~200",
+      "stat1Label": "distributors",
+      "stat2Value": "up to 100,000",
+      "stat2Label": "products per distributor",
+      "featuredTitle": "New products & highlights",
+      "featuredBadge": "New product",
+      "featuredName": "4-way ceiling cassette air conditioner, 8.0kW",
+      "featuredDescription": "New 3-phase 200V model for large offices and stores",
+      "featuredCta": "Log in to see prices and stock"
+    },
+    "news": {
+      "title": "News",
+      "news1": "Business hours and deliveries over the New Year holiday",
+      "news2": "Notice of our new warranty policy",
+      "news3": "Launch of the new AC-MI-PK80",
+      "viewAll": "View all news"
+    },
+    "categories": {
+      "title": "What we supply",
+      "electrical": {
+        "name": "Electrical materials",
+        "items": "Distribution boards, breakers, wiring devices, cables"
+      },
+      "fa": {
+        "name": "FA equipment",
+        "items": "Sensors, controllers, control panel components"
+      },
+      "hvac": {
+        "name": "Air conditioning",
+        "items": "Residential and commercial AC, ventilation fans"
+      },
+      "housing": {
+        "name": "Housing equipment",
+        "items": "Lighting, water heaters, solar power"
+      }
+    },
+    "features": {
+      "title": "What can you do on this site?",
+      "subtitle": "Log in to unlock search, prices, stock and ordering",
+      "compare": {
+        "title": "Compare and order in bulk",
+        "description": "Compare products from multiple suppliers on one screen and order many items at once."
+      },
+      "tracking": {
+        "title": "Track your orders",
+        "description": "Every order shows its status and estimated delivery date, from awaiting confirmation to delivered."
+      }
+    },
+    "flow": {
+      "title": "How ordering works",
+      "login": {
+        "title": "Log in",
+        "description": "Use the account issued by your company"
+      },
+      "search": {
+        "title": "Find products",
+        "description": "Search, filter and ask the chatbot"
+      },
+      "order": {
+        "title": "Place order",
+        "description": "Enter quantities and delivery address, review, then order"
+      },
+      "confirm": {
+        "title": "Awaiting confirmation",
+        "description": "Sales confirms your order"
+      },
+      "delivery": {
+        "title": "Awaiting delivery",
+        "description": "Logistics ships and delivers your order"
+      }
+    },
+    "company": {
+      "title": "Company profile",
+      "name": {
+        "label": "Company name",
+        "value": "Ryokou Co., Ltd."
+      },
+      "founded": {
+        "label": "Founded",
+        "value": "1960"
+      },
+      "headOffice": {
+        "label": "Head office",
+        "value": "〒514-0131 6-5 Anotsudai 1-chome, Tsu, Mie"
+      },
+      "offices": {
+        "label": "Offices",
+        "value": "Head office / Tsu / FA / Yokkaichi / Suzuka / Matsusaka / Ise / Housing (Suzuka) / Takarazuka"
+      },
+      "business": {
+        "label": "Business",
+        "value": "Electrical materials, housing equipment, FA equipment and air conditioning"
+      },
+      "group": {
+        "label": "Group",
+        "value": "Taisei Holdings"
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "phoneLabel": "Phone",
+      "faxLabel": "Fax"
+    }
   }
 }

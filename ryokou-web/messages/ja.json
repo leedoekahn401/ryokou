@@ -49,5 +49,113 @@
     "replyContact": "メール（ryoko.company@gmail.com）またはFAX（03-1234-5678）にてお問い合わせいただけます。",
     "replyOrder": "ご注文内容は注文一覧ページでご確認いただけます。個別のご相談は ryoko.company@gmail.com までご連絡ください。",
     "replyFallback": "お問い合わせありがとうございます。お見積りや詳細については、ryoko.company@gmail.com またはFAX（03-1234-5678）までご連絡ください。"
+  },
+  "Home": {
+    "hero": {
+      "badge": "ご契約企業様専用",
+      "title": "大量・多品種の商品を最適価格で",
+      "stat1Value": "約200",
+      "stat1Label": "社の仕入先",
+      "stat2Value": "最大100,000",
+      "stat2Label": "点（1仕入先あたり）",
+      "featuredTitle": "新商品・お知らせ",
+      "featuredBadge": "新商品",
+      "featuredName": "天井カセット形4方向エアコン 8.0kW",
+      "featuredDescription": "大型オフィス・店舗向け 三相200V 新モデル",
+      "featuredCta": "ログインして価格・在庫を確認"
+    },
+    "news": {
+      "title": "お知らせ",
+      "news1": "年末年始の営業および配送スケジュール",
+      "news2": "新しい保証規定のお知らせ",
+      "news3": "新商品 AC-MI-PK80 発売",
+      "viewAll": "お知らせ一覧"
+    },
+    "categories": {
+      "title": "取扱分野",
+      "electrical": {
+        "name": "電設資材",
+        "items": "分電盤、ブレーカー、配線器具、ケーブル"
+      },
+      "fa": {
+        "name": "FA機器",
+        "items": "センサー、制御機器、制御盤部品"
+      },
+      "hvac": {
+        "name": "空調",
+        "items": "家庭用・業務用エアコン、換気扇"
+      },
+      "housing": {
+        "name": "住宅設備",
+        "items": "照明器具、給湯器、太陽光発電"
+      }
+    },
+    "features": {
+      "title": "このサイトでできること",
+      "subtitle": "ログインすると検索・価格・在庫・発注機能をご利用いただけます",
+      "compare": {
+        "title": "比較して大量発注",
+        "description": "複数の仕入先の商品を1画面で比較し、まとめて発注できます。"
+      },
+      "tracking": {
+        "title": "注文状況の確認",
+        "description": "各注文のステータスとお届け予定日を、確認待ちから配達完了まで表示します。"
+      }
+    },
+    "flow": {
+      "title": "ご注文の流れ",
+      "login": {
+        "title": "ログイン",
+        "description": "会社から発行されたアカウントを使用"
+      },
+      "search": {
+        "title": "商品検索",
+        "description": "検索・絞り込み・チャットボットに質問"
+      },
+      "order": {
+        "title": "発注",
+        "description": "数量と配送先を入力し、確認して発注"
+      },
+      "confirm": {
+        "title": "確認待ち",
+        "description": "営業部門が注文を確認します"
+      },
+      "delivery": {
+        "title": "配送待ち",
+        "description": "物流部門が出荷・配送します"
+      }
+    },
+    "company": {
+      "title": "会社概要",
+      "name": {
+        "label": "会社名",
+        "value": "菱工産業株式会社"
+      },
+      "founded": {
+        "label": "設立",
+        "value": "1960年"
+      },
+      "headOffice": {
+        "label": "本社",
+        "value": "〒514-0131 三重県津市あのつ台1丁目6-5"
+      },
+      "offices": {
+        "label": "事業所",
+        "value": "本社 / 津 / FA / 四日市 / 鈴鹿 / 松阪 / 伊勢 / ハウジング（鈴鹿） / 宝塚"
+      },
+      "business": {
+        "label": "事業内容",
+        "value": "電設資材、住宅設備機器、FA機器、空調機器"
+      },
+      "group": {
+        "label": "グループ",
+        "value": "大成ホールディングス"
+      }
+    },
+    "contact": {
+      "title": "お問い合わせ",
+      "phoneLabel": "電話",
+      "faxLabel": "FAX"
+    }
   }
 }
