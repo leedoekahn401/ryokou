@@ -1,0 +1,53 @@
+{
+  "Metadata": {
+    "title": "菱工株式会社",
+    "description": "菱工株式会社の公式ウェブサイト"
+  },
+  "Nav": {
+    "home": "ホーム",
+    "products": "製品一覧",
+    "language": "言語",
+    "orders": "注文一覧"
+  },
+  "Common": {
+    "companyName": "菱工株式会社"
+  },
+  "ProductList": {
+    "title": "製品一覧",
+    "searchPlaceholder": "製品を検索...",
+    "filters": "フィルター",
+    "clearAll": "すべてクリア",
+    "category": "カテゴリ",
+    "priceRange": "価格帯",
+    "availability": "在庫状況",
+    "inStockOnly": "在庫ありのみ",
+    "inStock": "在庫あり",
+    "outOfStock": "在庫切れ",
+    "addToOrder": "注文に追加",
+    "viewDetails": "詳細"
+  },
+  "Footer": {
+    "faxLabel": "FAX",
+    "faxNumber": "03-1234-5678",
+    "emailLabel": "Gmail",
+    "emailAddress": "ryoko.company@gmail.com",
+    "copyright": "© {year} 菱工株式会社. All rights reserved."
+  },
+  "Chatbot": {
+    "title": "菱工アシスタント",
+    "subtitle": "オンライン · 即時返信",
+    "openLabel": "チャットを開く",
+    "closeLabel": "チャットを閉じる",
+    "resetLabel": "会話をリセット",
+    "placeholder": "メッセージを入力...",
+    "send": "送信",
+    "welcome": "こんにちは！菱工株式会社へようこそ。どのようなご用件でしょうか？",
+    "quickProducts": "製品を見る",
+    "quickStock": "在庫・価格を確認",
+    "quickContact": "お問い合わせ先",
+    "replyProducts": "電気資材、FA機器、空調設備（Steel Cable、Circuit Breaker、PLC Controller、Air Conditionerなど）を取り扱っております。製品一覧ページをご覧いただくか、製品名をお尋ねください。",
+    "replyContact": "メール（ryoko.company@gmail.com）またはFAX（03-1234-5678）にてお問い合わせいただけます。",
+    "replyOrder": "ご注文内容は注文一覧ページでご確認いただけます。個別のご相談は ryoko.company@gmail.com までご連絡ください。",
+    "replyFallback": "お問い合わせありがとうございます。お見積りや詳細については、ryoko.company@gmail.com またはFAX（03-1234-5678）までご連絡ください。"
+  }
+}

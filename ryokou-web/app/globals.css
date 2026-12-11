@@ -1,3 +1,5 @@
+@layer theme, base, antd, components, utilities;
+
 @import "tailwindcss";
 
 :root {
@@ -23,4 +25,54 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  .ant-btn-primary:not(:disabled):not(.ant-btn-disabled) {
+    background-color: navy;
+    border-color: navy;
+    color: #ffffff;
+  }
+
+  .ant-btn-primary:not(:disabled):not(.ant-btn-disabled):hover,
+  .ant-btn-primary:not(:disabled):not(.ant-btn-disabled):focus-visible {
+    background-color: #000099;
+    border-color: #000099;
+    color: #ffffff;
+  }
+
+  .ant-btn-primary:not(:disabled):not(.ant-btn-disabled):active {
+    background-color: #000066;
+    border-color: #000066;
+    color: #ffffff;
+  }
+
+  .ant-btn-default:not(:disabled):not(.ant-btn-disabled) {
+    background-color: #ffffff;
+    border-color: navy;
+    color: navy;
+  }
+
+  .ant-btn-default:not(:disabled):not(.ant-btn-disabled):hover,
+  .ant-btn-default:not(:disabled):not(.ant-btn-disabled):focus-visible {
+    background-color: navy;
+    border-color: navy;
+    color: #ffffff;
+  }
+
+  .ant-btn-default:not(:disabled):not(.ant-btn-disabled):active {
+    background-color: #000066;
+    border-color: #000066;
+    color: #ffffff;
+  }
+
+  .ant-btn-link:not(:disabled):not(.ant-btn-disabled),
+  .ant-btn-text:not(:disabled):not(.ant-btn-disabled) {
+    color: navy;
+  }
+
+  .ant-btn-link:not(:disabled):not(.ant-btn-disabled):hover,
+  .ant-btn-text:not(:disabled):not(.ant-btn-disabled):hover {
+    color: #000099;
+  }
 }

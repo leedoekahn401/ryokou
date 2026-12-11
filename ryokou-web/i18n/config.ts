@@ -1,0 +1,15 @@
+export const locales = ["ja", "en", "vi"] as const;
+export type Locale = (typeof locales)[number];
+
+export const defaultLocale: Locale = "ja";
+export const LOCALE_COOKIE = "NEXT_LOCALE";
+
+export const localeLabels: Record<Locale, string> = {
+  ja: "日本語",
+  en: "English",
+  vi: "Tiếng Việt",
+};
+
+export function isLocale(value: unknown): value is Locale {
+  return locales.includes(value as Locale);
+}

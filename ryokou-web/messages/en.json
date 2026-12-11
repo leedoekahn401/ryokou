@@ -1,0 +1,53 @@
+{
+  "Metadata": {
+    "title": "Ryoko Co., Ltd.",
+    "description": "Official website of Ryoko Co., Ltd."
+  },
+  "Nav": {
+    "home": "Home",
+    "products": "Products",
+    "language": "Language",
+    "orders": "Orders"
+  },
+  "Common": {
+    "companyName": "Ryoko Co., Ltd."
+  },
+  "ProductList": {
+    "title": "Product List",
+    "searchPlaceholder": "Search products...",
+    "filters": "Filters",
+    "clearAll": "Clear all",
+    "category": "Category",
+    "priceRange": "Price Range",
+    "availability": "Availability",
+    "inStockOnly": "In stock only",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock",
+    "addToOrder": "Add to Order",
+    "viewDetails": "Details"
+  },
+  "Footer": {
+    "faxLabel": "Fax",
+    "faxNumber": "+81-3-1234-5678",
+    "emailLabel": "Gmail",
+    "emailAddress": "ryoko.company@gmail.com",
+    "copyright": "© {year} Ryoko Co., Ltd. All rights reserved."
+  },
+  "Chatbot": {
+    "title": "Ryoko Assistant",
+    "subtitle": "Online · Typically replies instantly",
+    "openLabel": "Open chat",
+    "closeLabel": "Close chat",
+    "resetLabel": "Reset conversation",
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "welcome": "Hello! Welcome to Ryoko Co., Ltd. How can I help you today?",
+    "quickProducts": "View products",
+    "quickStock": "Check stock & prices",
+    "quickContact": "Contact info",
+    "replyProducts": "We offer Electrical Materials, FA Equipment, and HVAC systems (e.g., Steel Cable, Circuit Breaker, PLC Controller, Air Conditioner). Visit the Products page or ask me about a specific item!",
+    "replyContact": "You can reach us via Email at ryoko.company@gmail.com or Fax at +81-3-1234-5678.",
+    "replyOrder": "You can review your orders on the Orders page. If you need assistance with a specific order, please email ryoko.company@gmail.com.",
+    "replyFallback": "Thank you for your message! For detailed inquiries or quotes, please contact us at ryoko.company@gmail.com or +81-3-1234-5678."
+  }
+}

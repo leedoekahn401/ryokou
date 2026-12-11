@@ -1,0 +1,53 @@
+{
+  "Metadata": {
+    "title": "Công ty Ryoko",
+    "description": "Trang web chính thức của Công ty Cổ phần Ryoko"
+  },
+  "Nav": {
+    "home": "Trang chủ",
+    "products": "Sản phẩm",
+    "language": "Ngôn ngữ",
+    "orders": "Đơn hàng"
+  },
+  "Common": {
+    "companyName": "Công ty Ryoko"
+  },
+  "ProductList": {
+    "title": "Danh sách sản phẩm",
+    "searchPlaceholder": "Tìm kiếm sản phẩm...",
+    "filters": "Bộ lọc",
+    "clearAll": "Xóa tất cả",
+    "category": "Danh mục",
+    "priceRange": "Khoảng giá",
+    "availability": "Tình trạng kho",
+    "inStockOnly": "Chỉ còn hàng",
+    "inStock": "Còn hàng",
+    "outOfStock": "Hết hàng",
+    "addToOrder": "Thêm vào đơn",
+    "viewDetails": "Chi tiết"
+  },
+  "Footer": {
+    "faxLabel": "Fax",
+    "faxNumber": "+81-3-1234-5678",
+    "emailLabel": "Gmail",
+    "emailAddress": "ryoko.company@gmail.com",
+    "copyright": "© {year} Công ty Ryoko. All rights reserved."
+  },
+  "Chatbot": {
+    "title": "Trợ lý Ryoko",
+    "subtitle": "Trực tuyến · Phản hồi ngay lập tức",
+    "openLabel": "Mở khung chat",
+    "closeLabel": "Đóng khung chat",
+    "resetLabel": "Đặt lại cuộc trò chuyện",
+    "placeholder": "Nhập tin nhắn...",
+    "send": "Gửi",
+    "welcome": "Xin chào! Chào mừng đến với Công ty Ryoko. Tôi có thể giúp gì cho bạn hôm nay?",
+    "quickProducts": "Xem sản phẩm",
+    "quickStock": "Kiểm tra kho & giá",
+    "quickContact": "Thông tin liên hệ",
+    "replyProducts": "Chúng tôi cung cấp Vật tư điện, Thiết bị tự động hóa (FA) và Hệ thống HVAC (như Steel Cable, Circuit Breaker, PLC Controller, Air Conditioner). Bạn có thể vào trang Sản phẩm hoặc hỏi tên sản phẩm cụ thể!",
+    "replyContact": "Bạn có thể liên hệ với chúng tôi qua Email: ryoko.company@gmail.com hoặc Fax: +81-3-1234-5678.",
+    "replyOrder": "Bạn có thể xem đơn hàng tại trang Đơn hàng. Nếu cần hỗ trợ thêm, vui lòng gửi email tới ryoko.company@gmail.com.",
+    "replyFallback": "Cảm ơn bạn đã nhắn tin! Để được báo giá hoặc tư vấn chi tiết, vui lòng liên hệ ryoko.company@gmail.com hoặc Fax +81-3-1234-5678."
+  }
+}
