@@ -98,7 +98,8 @@ export function useOrderDraft() {
 
   const totalQty = lines.reduce((sum, l) => sum + l.qty, 0);
   const subtotal = lines.reduce((sum, l) => sum + l.product.price * l.qty, 0);
-  const total = subtotal + Math.floor(subtotal * TAX_RATE);
+  const tax = Math.floor(subtotal * TAX_RATE);
+  const total = subtotal + tax;
 
-  return { lines, add, remove, clear, totalQty, subtotal, total };
+  return { lines, add, setQty, remove, clear, totalQty, subtotal, tax, total };
 }
