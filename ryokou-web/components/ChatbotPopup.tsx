@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useEffectEvent, useRef, useState } from "react";
 import {
   CloseOutlined,
   MessageOutlined,
@@ -8,6 +8,7 @@ import {
 } from "@ant-design/icons";
 import { useTranslations } from "next-intl";
 import ChatbotMessageList from "@/components/ChatbotMessageList";
+import { OPEN_CHAT_EVENT, type OpenChatDetail } from "@/lib/chat-events";
 import { CHAT_QUICK_REPLIES } from "@/lib/message-data";
 import {
   buildInitialMessages,
@@ -66,6 +67,17 @@ export default function ChatbotPopup() {
     setMessages((prev) => [...prev, userMsg, botMsg]);
     setInput("");
   };
+
+  const handleOpenChat = useEffectEvent((e: Event) => {
+    const { message } = (e as CustomEvent<OpenChatDetail>).detail ?? {};
+    setIsOpen(true);
+    if (message?.trim()) sendMessage(message);
+  });
+
+  useEffect(() => {
+    window.addEventListener(OPEN_CHAT_EVENT, handleOpenChat);
+    return () => window.removeEventListener(OPEN_CHAT_EVENT, handleOpenChat);
+  }, []);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

@@ -13,8 +13,6 @@
     "companyName": "Ryoko Co., Ltd."
   },
   "ProductList": {
-    "title": "Product List",
-    "searchPlaceholder": "Search products...",
     "filters": "Filters",
     "clearAll": "Clear all",
     "category": "Category",
@@ -29,6 +27,23 @@
     "outOfStock": "Out of Stock",
     "addToOrder": "Add to Order",
     "viewDetails": "Details"
+  },
+  "ProductSearch": {
+    "title": "Find Products",
+    "description": "There are four ways to find products: search by part number or keyword, describe what you need in a sentence (semantic search), narrow down with the filters on the left, or ask us in the chat.",
+    "modeLabel": "Search method",
+    "modeKeyword": "Part No. / Keyword",
+    "modeText": "Describe in a Sentence",
+    "keywordLabel": "Enter a part number or keyword",
+    "keywordPlaceholder": "e.g. EL-101, breaker",
+    "textLabel": "Describe the product or use you need in a sentence",
+    "textPlaceholder": "Air conditioners for a new 3-floor office. About 40 rooms, 200V power.",
+    "examplesLabel": "Examples:",
+    "example1": "30mA earth leakage breaker for a factory distribution board",
+    "example2": "Indoor wiring cable for a 20-unit apartment building",
+    "example3": "Controller to automate a production line",
+    "search": "Search",
+    "chat": "Ask in Chat"
   },
   "Footer": {
     "faxLabel": "Fax",

@@ -13,8 +13,6 @@
     "companyName": "菱工株式会社"
   },
   "ProductList": {
-    "title": "製品一覧",
-    "searchPlaceholder": "製品を検索...",
     "filters": "フィルター",
     "clearAll": "すべてクリア",
     "category": "カテゴリ",
@@ -29,6 +27,23 @@
     "outOfStock": "在庫切れ",
     "addToOrder": "注文に追加",
     "viewDetails": "詳細"
+  },
+  "ProductSearch": {
+    "title": "商品を探す",
+    "description": "品番・キーワードで探す、文章で探す（意味検索）、左の条件で絞り込む、チャットで相談する、の4つの方法がございます。",
+    "modeLabel": "検索方法",
+    "modeKeyword": "品番・キーワード",
+    "modeText": "文章で探す（意味検索）",
+    "keywordLabel": "品番・キーワードを入力してください",
+    "keywordPlaceholder": "例：EL-101、ブレーカー",
+    "textLabel": "必要な商品や用途を、文章で入力してください",
+    "textPlaceholder": "新築オフィス3フロア分のエアコン。約40部屋、200V電源。",
+    "examplesLabel": "入力例：",
+    "example1": "工場の分電盤用 漏電遮断器 30mA",
+    "example2": "アパート20戸分の屋内配線用ケーブル",
+    "example3": "生産ラインを自動化する制御装置",
+    "search": "検索",
+    "chat": "チャットで相談"
   },
   "Footer": {
     "faxLabel": "FAX",

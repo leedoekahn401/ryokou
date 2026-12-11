@@ -13,8 +13,6 @@
     "companyName": "Công ty Ryoko"
   },
   "ProductList": {
-    "title": "Danh sách sản phẩm",
-    "searchPlaceholder": "Tìm kiếm sản phẩm...",
     "filters": "Bộ lọc",
     "clearAll": "Xóa tất cả",
     "category": "Danh mục",
@@ -29,6 +27,23 @@
     "outOfStock": "Hết hàng",
     "addToOrder": "Thêm vào đơn",
     "viewDetails": "Chi tiết"
+  },
+  "ProductSearch": {
+    "title": "Tìm sản phẩm",
+    "description": "Có bốn cách tìm sản phẩm: tìm theo mã hoặc từ khóa, mô tả nhu cầu bằng câu (tìm kiếm ngữ nghĩa), lọc theo điều kiện bên trái, hoặc trao đổi qua chat.",
+    "modeLabel": "Cách tìm kiếm",
+    "modeKeyword": "Mã SP / Từ khóa",
+    "modeText": "Mô tả bằng câu",
+    "keywordLabel": "Nhập mã sản phẩm hoặc từ khóa",
+    "keywordPlaceholder": "Ví dụ: EL-101, cầu dao",
+    "textLabel": "Mô tả sản phẩm hoặc mục đích sử dụng bằng câu",
+    "textPlaceholder": "Điều hòa cho văn phòng mới 3 tầng. Khoảng 40 phòng, điện 200V.",
+    "examplesLabel": "Ví dụ:",
+    "example1": "Cầu dao chống giật 30mA cho tủ điện nhà máy",
+    "example2": "Cáp đi dây trong nhà cho chung cư 20 căn",
+    "example3": "Bộ điều khiển tự động hóa dây chuyền sản xuất",
+    "search": "Tìm kiếm",
+    "chat": "Hỏi qua chat"
   },
   "Footer": {
     "faxLabel": "Fax",
